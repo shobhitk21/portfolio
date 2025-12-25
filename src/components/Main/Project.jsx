@@ -160,6 +160,26 @@ const Project = () => {
                             <a href="https://github.com/shobhitk21/AITD-Connect" className="custom-btn btn-codigo" target="_blank" rel="noopener noreferrer">Repository</a>
                         </div>
                     </SwiperSlide>
+                    <SwiperSlide className='caja'>
+                        <img
+                            src={proyectImg(`./hangman.png`)}
+                            alt='proyectos'
+                        />
+                        <div className="content">
+                            <h3>Hangman</h3>
+                            <p>
+                                Word Guessing Game
+                            </p>
+                            <p className="tecnologias">
+                                React
+                                <span> -</span> HTML
+                                <span> -</span> CSS
+                                <span> -</span> TypeScript
+                            </p>
+                            <a href="https://hangman-k7yy.onrender.com/" className="custom-btn btn" target="_blank" rel="noopener noreferrer"><span>Demo</span></a>
+                            <a href="https://github.com/shobhitk21/hangman" className="custom-btn btn-codigo" target="_blank" rel="noopener noreferrer">Repository</a>
+                        </div>
+                    </SwiperSlide>
                 </Swiper>
                 <div className="swiper-pagination"></div>
             </div>

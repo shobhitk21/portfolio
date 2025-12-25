@@ -284,6 +284,48 @@ const Project = () => {
         </div>
       </Modal>
 
+      <Modal
+        estado={estadoModal13}
+        cambiarEstado={cambiarEstadoModal13}
+      >
+        <div className="content-modal">
+          <div className="pw-content">
+            <div className="eins-modal-preview"><img src={proyectsImg(`./hangman.png`)} alt="" /></div>
+            <div className="eins-modal-text">
+              <p>
+                <FormattedMessage
+                  id='projects-info-13-p1'
+                  defaultMessage='Hangman, game created for the fun.'
+                />
+              </p>
+              <p>
+                <FormattedMessage
+                  id='projects-info-13-p2' 
+                  defaultMessage='In this game you have to guess the correct word so to avoid death of an stickman.'
+                />
+              </p>
+              <div className="eins-modal-text-2">
+                <span>Link:</span> <a href="https://hangman-k7yy.onrender.com" target="_blank">Hangman</a>
+              </div>
+              <div className="eins-modal-text-3">
+                <span>
+                  <FormattedMessage
+                    id='projects-tec'
+                    defaultMessage='Used technology: '
+                  />
+                </span>
+                <span>
+                  React
+                  <span> -</span> HTML
+                  <span> -</span> CSS
+                  <span> -</span> TypeScript
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </Modal>
+
       <ScrollToTop />
 
       <Footer />
